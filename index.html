@@ -107,10 +107,19 @@ section{padding:96px 0}
 .about .pic{position:relative}
 .about .pic img{border-radius:var(--r);width:100%;height:480px;object-fit:cover}
 .about .pic .sm{position:absolute;right:-24px;bottom:-34px;width:46%;height:210px;border:8px solid #fff;box-shadow:0 14px 36px rgba(0,0,0,.18)}
-.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
-.vals div{background:var(--bg);border-radius:10px;padding:16px;text-align:center}
-.vals svg{width:28px;height:28px;stroke:var(--red);fill:none;stroke-width:1.8;margin:0 auto 6px}
-.vals b{font-size:15px;font-weight:600}
+
+.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px;counter-reset:j}
+.journey div{position:relative;background:var(--bg);border-radius:10px;padding:16px 16px 14px;border-top:3px solid var(--line)}
+.journey div.now{background:var(--dark);border-top-color:var(--red)}
+.journey b{display:block;font-family:var(--hd);font-size:26px;color:var(--red);line-height:1.05}
+.journey span{display:block;font-weight:700;font-size:14.5px;line-height:1.3;margin:4px 0 4px;color:var(--ink)}
+.journey .now span{color:#fff}
+.journey small{display:block;font-size:13px;color:var(--mut);line-height:1.4}
+.journey .now small{color:#a9adb6}
+.partners{text-align:center;margin-top:26px;font-family:var(--hd);font-weight:700;font-size:22px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink2)}
+.partners span{display:block;font-family:var(--bd);font-size:13px;font-weight:700;letter-spacing:.16em;color:var(--red);margin-bottom:4px}
+.pj .rep{font-size:12px;font-style:italic;color:var(--mut);margin-top:8px}
+.gal{grid-auto-flow:dense}
 
 /* solutions */
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
@@ -270,7 +279,7 @@ footer a:hover{color:#fff}
  .tm{padding:20px 12px}.av{width:64px;height:64px;font-size:24px}.tm b{font-size:20px}
  .steps{grid-template-columns:repeat(2,1fr)}
  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}
- .vals{grid-template-columns:1fr 1fr 1fr;gap:8px}.vals div{padding:12px 6px}
+ .journey{grid-template-columns:1fr;gap:10px}
  .fgrid{grid-template-columns:1fr;gap:28px}
  .strip .l a:last-child{display:none}
  .marq span{font-size:22px;padding:14px 26px}
@@ -334,7 +343,7 @@ footer a:hover{color:#fff}
   <div class="in rv">
    <div><b>9+</b><span>Industry-leading customers</span></div>
    <div><b>8</b><span>Solution domains</span></div>
-   <div><b>6+</b><span>Robotic &amp; SPM projects shown</span></div>
+   <div><b>10+</b><span>Years of engineering experience</span></div>
    <div><b>100%</b><span>In-house design &amp; programming</span></div>
   </div>
  </div>
@@ -344,13 +353,13 @@ footer a:hover{color:#fff}
  <div class="wrap about">
   <div class="rv">
    <div class="eyebrow r">About Us</div>
-   <div class="head" style="margin-bottom:22px"><h2>Automation that amplifies people</h2></div>
-   <p>Aetherbots Automation and Controls is an industrial automation company transforming manufacturing processes with innovative, efficient and scalable solutions. Formerly known as Aetherbots Automation Pvt. Ltd., we have grown into a full-service automation firm built for the modern industrial landscape.</p>
-   <p>We believe automation is not about replacing humans but amplifying human potential — enabling businesses to focus on creativity, innovation and growth. Our mission is to bridge the gap between technology and industry with end-to-end solutions that improve <b>productivity, safety and ROI</b>.</p>
-   <div class="vals">
-    <div><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 6-7"/><path d="M14 8h4v4"/></svg><b>Productivity</b></div>
-    <div><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b>Safety</b></div>
-    <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9h5a2 2 0 010 4h-4a2 2 0 000 4h5M12 6v2M12 16v2"/></svg><b>ROI</b></div>
+   <div class="head" style="margin-bottom:22px"><h2>From mechanical roots to automation innovation</h2></div>
+   <p>Aetherbots Automation and Controls is the next step in our engineering journey. Our roots lie in Gowri Casting, which brings over 10 years of experience in the mechanical field. Building on this foundation, we founded Aetherbots Automation Pvt. Ltd. and, for more than two years, delivered automation projects for leading manufacturers.</p>
+   <p>Our core ideology is to <b>innovate in automation</b>. To give innovation the focus it deserves, we have established Aetherbots Automation and Controls as our dedicated automation company, specialising in robotics and controls, while Aetherbots Automation Pvt. Ltd. continues as our trading company.</p>
+   <div class="journey">
+    <div><b>10+ Years</b><span>Gowri Casting</span><small>Mechanical manufacturing foundation</small></div>
+    <div><b>2+ Years</b><span>Aetherbots Automation Pvt. Ltd.</span><small>Automation projects &middot; now our trading company</small></div>
+    <div class="now"><b>Today</b><span>Aetherbots Automation and Controls</span><small>Robotics &amp; controls, built on innovation</small></div>
    </div>
   </div>
   <div class="pic rv">
@@ -421,8 +430,11 @@ footer a:hover{color:#fff}
    <article class="pj rv" data-c="spm"><div class="im"><img src="img/press-fit.jpg" alt="Press fit machine" loading="lazy"><span class="cl">Nokia</span></div><div class="tx"><h3>Press Fit Machine</h3><p><b>Project:</b> Pressing the product to a defined load.</p><p><b>Scope:</b> Complete machine and line integration.</p><p><b>Equipment:</b> Servo, PLC, HMI, VFD and load cell.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Consistent product quality with no manual damage.</div></div></article>
    <article class="pj rv" data-c="robot"><div class="im"><img src="img/pick-place.jpg" alt="Motor body pick and place robot cell" loading="lazy"><span class="cl">Silver</span></div><div class="tx"><h3>Motor Body Pick &amp; Place</h3><p><b>Project:</b> Pick the motor body, heat it with an IGBT induction machine and place it over the coil on the conveyor.</p><p><b>Scope:</b> Mechanical fabrication and operational programming.</p><p><b>Equipment:</b> GP25 robot, IGBT induction machine, pneumatics, sensors.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Faster cycle time and higher production efficiency.</div></div></article>
    <article class="pj rv" data-c="robot"><div class="im"><img src="img/touchup-booth.jpg" alt="Robotic touch-up spraying booth" loading="lazy"><span class="cl">Motherson</span></div><div class="tx"><h3>Robotic Touch-Up Booth</h3><p><b>Project:</b> Dual-robot final paint touch-up for automotive parts, synchronised with the conveyor.</p><p><b>Scope:</b> Complete robotic integration and programming.</p><p><b>Equipment:</b> KF121 robots, PLC &amp; HMI, PCS, EP regulator, spray gun, Keyence vision.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Faster cycle time, less paint wastage, higher efficiency.</div></div></article>
-   <article class="pj rv" data-c="robot"><div class="im"><div class="noimg"><svg viewBox="0 0 24 24"><path d="M5 4h9v5H5zM9 9v3M7 12h4l1 8H6z"/><path d="M17 5c2 2 2 4 0 6M19 3c3 3 3 7 0 10"/></svg></div><span class="cl">Arion</span></div><div class="tx"><h3>Robotic Spraying Automation</h3><p><b>Project:</b> Clear coating of automotive products.</p><p><b>Scope:</b> Complete robotic integration and programming.</p><p><b>Equipment:</b> KF121 robot, servo turntable, PLC &amp; HMI, PCS, EP regulator, spray gun.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Faster cycle time, less paint wastage, higher efficiency.</div></div></article>
-   <article class="pj rv" data-c="ctrl"><div class="im"><img src="img/panel-1.jpg" alt="Control panel" loading="lazy"><span class="cl">Controls</span></div><div class="tx"><h3>Control Panels &amp; Retrofits</h3><p>Custom PLC, VFD and electrical control panels — designed, wired, tested and commissioned in-house, plus modernization of existing machines with new PLCs, HMIs and safety systems.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Mitsubishi, Siemens, Delta, Schneider, Omron and more.</div></div></article>
+   <article class="pj rv" data-c="robot"><div class="im"><img src="img/arion-spraying.jpg" alt="Robotic clear-coat spraying cell" loading="lazy"><span class="cl">Arion</span></div><div class="tx"><h3>Robotic Spraying Automation</h3><p><b>Project:</b> Clear coating of automotive products.</p><p><b>Scope:</b> Complete robotic integration and programming.</p><p><b>Equipment:</b> KF121 robot, servo turntable, PLC &amp; HMI, PCS, EP regulator, spray gun.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Faster cycle time, less paint wastage, higher efficiency.</div></div></article>
+   <article class="pj rv" data-c="ctrl"><div class="im"><img src="img/cleaning-transporter.jpg" alt="Overhead transporter for cleaning system" loading="lazy"><span class="cl">PON E India</span></div><div class="tx"><h3>Cleaning System &ndash; Transporter</h3><p><b>Project:</b> Overhead transporter that picks up cylindrical components and transfers them along the line to the discharge station.</p><p><b>Scope:</b> PLC and motion control programming for the pick-and-place sequence.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Automated, repeatable component transfer through the cleaning line.</div></div></article>
+   <article class="pj rv" data-c="spm"><div class="im"><img src="img/vpurlin-gantry.jpg" alt="V-purlin pick and stack XYZ gantry" loading="lazy"><span class="cl">Hyundai Wia</span></div><div class="tx"><h3>V-Purlin Pick &amp; Stack SPM</h3><p><b>Project:</b> Automatic pick-and-place and stacking of ~6 ft V-purlins coming off the production line.</p><p><b>Scope:</b> XYZ gantry with 5 servo axes &mdash; Y and Z move in sync, magnetic grippers pick each purlin; stops and sounds a buzzer after a 200-part stack.</p><p><b>Equipment:</b> Delta PLC, 5 &times; Delta servos, magnetic grippers.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>No manual lifting of long purlins; neat, accurately counted stacks.</div></div></article>
+   <article class="pj rv" data-c="spm ctrl"><div class="im"><img src="img/leak-test-2.jpg" alt="Leak test machine after retrofit" loading="lazy"><span class="cl">Mangal</span></div><div class="tx"><h3>Leak Test Machine &ndash; Retrofit</h3><p><b>Project:</b> Upgrade and retrofit of a leak &amp; dust checking machine.</p><p><b>Scope:</b> New PLC and HMI with programming; leak check with a Siemens proportional valve; barcode technology and SCADA for data tracking.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Repeatable leak testing with full part traceability and data logging.</div></div></article>
+   <article class="pj rv" data-c="ctrl"><div class="im"><img src="img/vfd-panel.jpg" alt="Dust collector VFD panel (representative image)" loading="lazy"><span class="cl">Henkel</span></div><div class="tx"><h3>Dust Collector VFD Panel</h3><p><b>Project:</b> Design and building of a VFD control panel for a dust collector.</p><p><b>Scope:</b> Panel design, fabrication and wiring &mdash; VFD motor control with relay logic, push buttons and indication.</p><p><b>Equipment:</b> Delta VFD, contactors, relays, SMPS, switchgear.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Soft start, speed control and lower energy use for the dust collector fan.</div><p class="rep">Representative image</p></div></article>
   </div>
  </div>
 </section>
@@ -432,9 +444,10 @@ footer a:hover{color:#fff}
   <div class="head c rv"><div class="eyebrow r">Trusted By</div><h2>Our Valued Customers</h2><p>Leading manufacturers across automotive, electronics, energy and industrial sectors.</p></div>
  </div>
  <div class="marq rv"><div class="tr">
-  <span>Nokia</span><span>Isuzu</span><span>Henkel</span><span>Motherson</span><span>Amara Raja</span><span>Danfoss</span><span>Arion</span><span>Aeolus</span><span>Hyundai Wia</span>
-  <span aria-hidden="true">Nokia</span><span aria-hidden="true">Isuzu</span><span aria-hidden="true">Henkel</span><span aria-hidden="true">Motherson</span><span aria-hidden="true">Amara Raja</span><span aria-hidden="true">Danfoss</span><span aria-hidden="true">Arion</span><span aria-hidden="true">Aeolus</span><span aria-hidden="true">Hyundai Wia</span>
+  <span>Nokia</span><span>Isuzu</span><span>Henkel</span><span>Motherson</span><span>Kawasaki Robotics</span><span>Amara Raja</span><span>Danfoss</span><span>Arion</span><span>Aeolus</span><span>Hyundai Wia</span>
+  <span aria-hidden="true">Nokia</span><span aria-hidden="true">Isuzu</span><span aria-hidden="true">Henkel</span><span aria-hidden="true">Motherson</span><span aria-hidden="true">Kawasaki Robotics</span><span aria-hidden="true">Amara Raja</span><span aria-hidden="true">Danfoss</span><span aria-hidden="true">Arion</span><span aria-hidden="true">Aeolus</span><span aria-hidden="true">Hyundai Wia</span>
  </div></div>
+ <div class="wrap"><p class="partners rv"><span>Automation Partners</span>Cyborg Industries &nbsp;&middot;&nbsp; Kiaan Robotics</p></div>
 </section>
 
 <section id="gallery" class="alt">
@@ -443,11 +456,17 @@ footer a:hover{color:#fff}
   <div class="gal rv">
    <img class="tall" src="img/conveyor.jpg" alt="Conveyor with fixtures" loading="lazy">
    <img src="img/robot-welding.jpg" alt="Robotic cell" loading="lazy">
-   <img src="img/od-inspection-2.jpg" alt="Inspection machine" loading="lazy">
+   <img src="img/fixture-1.jpg" alt="Assembly fixture" loading="lazy">
    <img class="tall" src="img/pick-place.jpg" alt="Robot cell" loading="lazy">
-   <img src="img/robot-cell.jpg" alt="Robot with parts" loading="lazy">
+   <img src="img/vpurlin-action.jpg" alt="Gantry stacking V-purlins" loading="lazy">
+   <img src="img/engine-fixture.jpg" alt="Engine assembly fixture" loading="lazy">
+   <img class="tall" src="img/fixture-2.jpg" alt="Machine fixture" loading="lazy">
+   <img src="img/leak-test.jpg" alt="Leak test machine" loading="lazy">
+   <img src="img/od-inspection-2.jpg" alt="Inspection machine" loading="lazy">
    <img src="img/panel-1.jpg" alt="PLC panel" loading="lazy">
    <img src="img/panel-2.jpg" alt="Control panel wiring" loading="lazy">
+   <img src="img/fixture-3.jpg" alt="Robotic booth" loading="lazy">
+   <img src="img/robot-cell.jpg" alt="Robot with parts" loading="lazy">
   </div>
  </div>
 </section>
