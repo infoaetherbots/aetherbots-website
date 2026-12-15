@@ -118,8 +118,6 @@ section{padding:96px 0}
 .journey .now span{color:#fff}
 .journey small{display:block;font-size:13px;color:var(--mut);line-height:1.4}
 .journey .now small{color:#a9adb6}
-.partners{text-align:center;margin-top:26px;font-family:var(--hd);font-weight:700;font-size:22px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink2)}
-.partners span{display:block;font-family:var(--bd);font-size:13px;font-weight:700;letter-spacing:.16em;color:var(--red);margin-bottom:4px}
 .pj .rep{font-size:12px;font-style:italic;color:var(--mut);margin-top:8px}
 .gal{grid-auto-flow:dense}
 
@@ -179,7 +177,8 @@ section{padding:96px 0}
 .marq{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .marq .tr{display:flex;gap:16px;width:max-content;animation:mq 34s linear infinite}
 .marq:hover .tr{animation-play-state:paused}
-.marq span{font-family:var(--hd);font-weight:700;font-size:28px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 38px;white-space:nowrap}
+.marq span{display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 34px;height:100px;flex:none}
+.marq img{height:56px;width:auto;max-width:210px;object-fit:contain}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* gallery */
@@ -284,7 +283,7 @@ footer a:hover{color:#fff}
  .journey{grid-template-columns:1fr;gap:10px}
  .fgrid{grid-template-columns:1fr;gap:28px}
  .strip .l a:last-child{display:none}
- .marq span{font-size:22px;padding:14px 26px}
+ .marq span{height:76px;padding:12px 22px}.marq img{height:42px;max-width:160px}
  .stats b{font-size:32px}.stats .in div{padding:18px}
 }
 </style>
@@ -434,7 +433,7 @@ footer a:hover{color:#fff}
    <article class="pj rv" data-c="robot"><div class="im"><img src="img/touchup-booth.jpg" alt="Robotic touch-up spraying booth" loading="lazy"><span class="cl">Motherson</span></div><div class="tx"><h3>Robotic Touch-Up Booth</h3><p><b>Project:</b> Dual-robot final paint touch-up for automotive parts, synchronised with the conveyor.</p><p><b>Scope:</b> Complete robotic integration and programming.</p><p><b>Equipment:</b> KF121 robots, PLC &amp; HMI, PCS, EP regulator, spray gun, Keyence vision.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Faster cycle time, less paint wastage, higher efficiency.</div></div></article>
    <article class="pj rv" data-c="robot"><div class="im"><img src="img/arion-spraying.jpg" alt="Robotic clear-coat spraying cell" loading="lazy"><span class="cl">Arion</span></div><div class="tx"><h3>Robotic Spraying Automation</h3><p><b>Project:</b> Clear coating of automotive products.</p><p><b>Scope:</b> Complete robotic integration and programming.</p><p><b>Equipment:</b> KF121 robot, servo turntable, PLC &amp; HMI, PCS, EP regulator, spray gun.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Faster cycle time, less paint wastage, higher efficiency.</div></div></article>
    <article class="pj rv" data-c="ctrl"><div class="im"><img src="img/cleaning-transporter.jpg" alt="Overhead transporter for cleaning system" loading="lazy"><span class="cl">PON E India</span></div><div class="tx"><h3>Cleaning System &ndash; Transporter</h3><p><b>Project:</b> Overhead transporter that picks up cylindrical components and transfers them along the line to the discharge station.</p><p><b>Scope:</b> PLC and motion control programming for the pick-and-place sequence.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Automated, repeatable component transfer through the cleaning line.</div></div></article>
-   <article class="pj rv" data-c="spm"><div class="im"><img src="img/vpurlin-gantry.jpg" alt="V-purlin pick and stack XYZ gantry" loading="lazy"><span class="cl">Hyundai Wia</span></div><div class="tx"><h3>V-Purlin Pick &amp; Stack SPM</h3><p><b>Project:</b> Automatic pick-and-place and stacking of ~6 ft V-purlins coming off the production line.</p><p><b>Scope:</b> XYZ gantry with 5 servo axes &mdash; Y and Z move in sync, magnetic grippers pick each purlin; stops and sounds a buzzer after a 200-part stack.</p><p><b>Equipment:</b> Delta PLC, 5 &times; Delta servos, magnetic grippers.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>No manual lifting of long purlins; neat, accurately counted stacks.</div></div></article>
+   <article class="pj rv" data-c="spm"><div class="im"><img src="img/vpurlin-gantry.jpg" alt="V-purlin pick and stack XYZ gantry" loading="lazy"><span class="cl">ZMS</span></div><div class="tx"><h3>V-Purlin Pick &amp; Stack SPM</h3><p><b>Project:</b> Automatic pick-and-place and stacking of ~6 ft V-purlins coming off the production line.</p><p><b>Scope:</b> XYZ gantry with 5 servo axes &mdash; Y and Z move in sync, magnetic grippers pick each purlin; stops and sounds a buzzer after a 200-part stack.</p><p><b>Equipment:</b> Delta PLC, 5 &times; Delta servos, magnetic grippers.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>No manual lifting of long purlins; neat, accurately counted stacks.</div></div></article>
    <article class="pj rv" data-c="spm ctrl"><div class="im"><img src="img/leak-test-2.jpg" alt="Leak test machine after retrofit" loading="lazy"><span class="cl">Mangal</span></div><div class="tx"><h3>Leak Test Machine &ndash; Retrofit</h3><p><b>Project:</b> Upgrade and retrofit of a leak &amp; dust checking machine.</p><p><b>Scope:</b> New PLC and HMI with programming; leak check with a Siemens proportional valve; barcode technology and SCADA for data tracking.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Repeatable leak testing with full part traceability and data logging.</div></div></article>
    <article class="pj rv" data-c="ctrl"><div class="im"><img src="img/vfd-panel.jpg" alt="Dust collector VFD panel (representative image)" loading="lazy"><span class="cl">Henkel</span></div><div class="tx"><h3>Dust Collector VFD Panel</h3><p><b>Project:</b> Design and building of a VFD control panel for a dust collector.</p><p><b>Scope:</b> Panel design, fabrication and wiring &mdash; VFD motor control with relay logic, push buttons and indication.</p><p><b>Equipment:</b> Delta VFD, contactors, relays, SMPS, switchgear.</p><div class="res"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Soft start, speed control and lower energy use for the dust collector fan.</div><p class="rep">Representative image</p></div></article>
   </div>
@@ -443,13 +442,12 @@ footer a:hover{color:#fff}
 
 <section id="clients">
  <div class="wrap">
-  <div class="head c rv"><div class="eyebrow r">Trusted By</div><h2>Our Valued Customers</h2><p>Leading manufacturers across automotive, electronics, energy and industrial sectors.</p></div>
+  <div class="head c rv"><div class="eyebrow r">Trusted By</div><h2>Our Valued Customers</h2><p>Leading manufacturers across automotive, electronics, robotics and industrial sectors.</p></div>
  </div>
  <div class="marq rv"><div class="tr">
-  <span>Nokia</span><span>Isuzu</span><span>Henkel</span><span>Motherson</span><span>Kawasaki Robotics</span><span>Amara Raja</span><span>Danfoss</span><span>Arion</span><span>Aeolus</span><span>Hyundai Wia</span>
-  <span aria-hidden="true">Nokia</span><span aria-hidden="true">Isuzu</span><span aria-hidden="true">Henkel</span><span aria-hidden="true">Motherson</span><span aria-hidden="true">Kawasaki Robotics</span><span aria-hidden="true">Amara Raja</span><span aria-hidden="true">Danfoss</span><span aria-hidden="true">Arion</span><span aria-hidden="true">Aeolus</span><span aria-hidden="true">Hyundai Wia</span>
+  <span><img src="img/logo-nokia.png" alt="Nokia" loading="lazy"></span><span><img src="img/logo-henkel.png" alt="Henkel" loading="lazy"></span><span><img src="img/logo-motherson.png" alt="Motherson" loading="lazy"></span><span><img src="img/logo-hyundai-wia.png" alt="Hyundai Wia" loading="lazy"></span><span><img src="img/logo-kawasaki-robotics.png" alt="Kawasaki Robotics" loading="lazy"></span><span><img src="img/logo-aeolus.png" alt="Aeolus" loading="lazy"></span><span><img src="img/logo-arion.png" alt="Arion" loading="lazy"></span>
+  <span aria-hidden="true"><img src="img/logo-nokia.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="img/logo-henkel.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="img/logo-motherson.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="img/logo-hyundai-wia.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="img/logo-kawasaki-robotics.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="img/logo-aeolus.png" alt="" loading="lazy"></span><span aria-hidden="true"><img src="img/logo-arion.png" alt="" loading="lazy"></span>
  </div></div>
- <div class="wrap"><p class="partners rv"><span>Automation Partners</span>Cyborg Industries &nbsp;&middot;&nbsp; Kiaan Robotics</p></div>
 </section>
 
 <section id="gallery" class="alt">
