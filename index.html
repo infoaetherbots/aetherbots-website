@@ -151,14 +151,6 @@ section{padding:96px 0}
 .prod i{flex:none;width:36px;height:36px;border-radius:8px;background:var(--red-l);display:grid;place-items:center}
 .prod i:before{content:"";width:10px;height:10px;background:var(--red);transform:rotate(45deg);border-radius:2px}
 .prod small{display:block;font-weight:400;color:var(--mut);font-size:14px}
-.fab{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.fab>div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:22px 22px}
-.fab h3{font-size:19px;margin:0 0 8px}
-.fab p,.fab2 p{margin:0;color:var(--mut);font-size:15px;line-height:1.55}
-.fab2{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px;background:#15171c;border-radius:12px;padding:26px}
-.fab2 h4{color:#fff;font-size:17px;margin:0 0 6px}
-.fab2 p{color:#b8bcc6}
-.fabnote{margin:18px 0 0;font-size:14px;color:var(--mut)}
 
 /* projects */
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin:-18px 0 34px}
@@ -262,8 +254,7 @@ footer a:hover{color:#fff}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.marq .tr{animation:none;flex-wrap:wrap;width:auto;justify-content:center}html{scroll-behavior:auto}}
 
 @media(max-width:1080px){
- .grid,.prod,.why,.fab{grid-template-columns:repeat(2,1fr)}
- .fab2{grid-template-columns:1fr}
+ .grid,.prod,.why{grid-template-columns:repeat(2,1fr)}
  .proj{grid-template-columns:repeat(2,1fr)}
  .team{grid-template-columns:repeat(3,1fr)}.tm.lead{grid-column:span 3}
  .steps{grid-template-columns:repeat(3,1fr);row-gap:36px}.steps:before{display:none}
@@ -284,7 +275,7 @@ footer a:hover{color:#fff}
 }
 @media(max-width:600px){
  body{font-size:16px}
- .grid,.prod,.why,.proj,.fab{grid-template-columns:1fr}
+ .grid,.prod,.why,.proj{grid-template-columns:1fr}
  .team{grid-template-columns:repeat(2,1fr)}.tm.lead{grid-column:span 2;flex-direction:column;text-align:center}
  .tm{padding:20px 12px}.av{width:64px;height:64px;font-size:24px}.tm b{font-size:20px}
  .steps{grid-template-columns:repeat(2,1fr)}
@@ -423,31 +414,9 @@ footer a:hover{color:#fff}
    <div class="rv"><i></i><span>Vision Inspection Systems<small>Vision-guided robotic handling</small></span></div>
    <div class="rv"><i></i><span>XYZ Gantry Machines<small>e.g. 7.5 kW gantry systems</small></span></div>
    <div class="rv"><i></i><span>Press Fit Machines<small>Semi-automatic, load-controlled</small></span></div>
-   <div class="rv"><i></i><span>Pre-Engineered Buildings &amp; Sheds<small>Production bays, warehouses &amp; utility blocks</small></span></div>
-   <div class="rv"><i></i><span>Mezzanine Floors &amp; Platforms<small>Load-rated decks &amp; operating platforms</small></span></div>
    <div class="rv"><i></i><span>Design &amp; Engineering<small>Mechanical, electrical &amp; controls</small></span></div>
    <div class="rv"><i></i><span>AMC, Training &amp; Upgrades<small>Modernization of existing machines</small></span></div>
   </div>
- </div>
-</section>
-
-<section id="fabrication" style="border-top:1px solid var(--line)">
- <div class="wrap">
-  <div class="head rv"><div class="eyebrow r">Structural &amp; Process Equipment</div><h2>Fabrication &amp; Plant Infrastructure</h2><p>Steel structures and process equipment for your plant, supplied through our fabrication partner in Chennai: from your GA drawing or a site visit to fabrication, painting and erection.</p></div>
-  <div class="fab">
-   <div class="rv"><h3>Pre-Engineered Buildings &amp; Industrial Sheds</h3><p>Portal frames, lattice trusses, built-up columns, purlins and roof &amp; wall sheeting for production bays, warehouses and utility blocks.</p></div>
-   <div class="rv"><h3>Structural Frames &amp; Canopies</h3><p>Tubular and built-up frames for covered yards, loading canopies, entrance porches, equipment shelters and machinery enclosures.</p></div>
-   <div class="rv"><h3>Pipe Racks, Trestles &amp; Supports</h3><p>Lattice and box trestles, cantilever brackets and sleeper supports for overhead piping, cable trays and service lines.</p></div>
-   <div class="rv"><h3>Mezzanine Floors &amp; Platforms</h3><p>Steel floor beams and joist grids with chequered plate, grating or RCC deck, plus elevated operating and maintenance platforms.</p></div>
-   <div class="rv"><h3>Stairs, Ladders, Handrails &amp; Walkways</h3><p>Staircases, cage ladders, walkway grating and handrail systems built to plant safety requirements.</p></div>
-   <div class="rv"><h3>Gates, Enclosures &amp; Site Infrastructure</h3><p>Heavy MS gates, security cabins, compound framing, storage racks, bunds and general site steelwork.</p></div>
-  </div>
-  <div class="fab2 rv">
-   <div><h4>Industrial Valves</h4><p>Gate, globe, ball, butterfly, needle, knife gate, check / NRV, foot, safety relief and pressure reducing valves.</p></div>
-   <div><h4>Strainers</h4><p>Y-strainers from ½" to 60", basket strainers (simplex &amp; duplex), T and conical strainers.</p></div>
-   <div><h4>Process Equipment</h4><p>Storage tanks, pressure vessels, heat exchangers, pipe spools &amp; skids in CS, SS 304 / 316 / 316L, cast iron and ductile iron.</p></div>
-  </div>
-  <p class="fabnote rv">Materials: IS 2062 MS sections and plate, stainless steel for corrosive or hygienic areas. Finish: primer, epoxy / PU top coat or galvanising as specified. Send us your drawing or site details for a quotation.</p>
  </div>
 </section>
 
@@ -567,7 +536,7 @@ footer a:hover{color:#fff}
    <p>Turnkey industrial automation — robotics, special purpose machines, PLC/HMI/SCADA and control panels from Chennai.</p>
   </div>
   <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#process">How we work</a></li><li><a href="#projects">Projects</a></li><li><a href="#team">Team</a></li><li><a href="#contact">Contact</a></li></ul></div>
-  <div><h4>Solutions</h4><ul><li><a href="#solutions">Robotic Integration</a></li><li><a href="#solutions">Special Purpose Machines</a></li><li><a href="#solutions">PLC · HMI · SCADA</a></li><li><a href="#services">Control Panels</a></li><li><a href="#fabrication">Structural Fabrication</a></li><li><a href="#solutions">Industry 4.0</a></li></ul></div>
+  <div><h4>Solutions</h4><ul><li><a href="#solutions">Robotic Integration</a></li><li><a href="#solutions">Special Purpose Machines</a></li><li><a href="#solutions">PLC · HMI · SCADA</a></li><li><a href="#services">Control Panels</a></li><li><a href="#solutions">Industry 4.0</a></li></ul></div>
   <div><h4>Contact</h4><ul><li><a href="tel:+918220180549">+91 82201 80549</a></li><li><a href="mailto:sales@aetherbotsautomationandcontrols.com">sales@aetherbots<wbr>automationandcontrols.com</a></li><li>Ambattur, Chennai – 600058</li><li>Mon – Sat · 9 AM – 6 PM</li></ul></div>
  </div>
  <div class="wrap fbot">
